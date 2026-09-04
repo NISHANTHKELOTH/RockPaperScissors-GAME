@@ -4,7 +4,7 @@ A simple and interactive Rock Paper Scissors game built using HTML, CSS, and Jav
 
 ## 🚀 Live Demo
 
-Rock Paper Scissors Game: rock-paper-scissors-game-drab-mu.vercel.app
+Rock Paper Scissors Game: [rock-paper-scissors-game-drab-mu.vercel.app](https://rock-paper-scissors-game-drab-mu.vercel.app/)
 
 ## ✨ Features
 
